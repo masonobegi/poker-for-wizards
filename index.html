@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Turn Passer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Turn Passing Game (2–5 players)</h1>
+
+    <section class="setup">
+      <input id="playerName" placeholder="Player name" maxlength="20">
+      <button id="addBtn">Add Player</button>
+      <button id="startBtn">Start Game</button>
+      <div id="setupMsg" class="msg"></div>
+    </section>
+
+    <section class="players">
+      <h2>Players</h2>
+      <ul id="playerList"></ul>
+    </section>
+
+    <section class="controls">
+      <div id="currentBox">Game not started</div>
+      <button id="nextBtn" disabled>Pass Turn</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
